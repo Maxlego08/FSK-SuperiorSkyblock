@@ -21,6 +21,7 @@ jobs:
     uses: GroupeZ-dev/actions/.github/workflows/build.yml@main
     with:
       project-name: "SuperiorSkyblock-zMenu"
+      java-version: "21"
       publish: false
       project-to-publish: "API:publish"
       discord-avatar-url: "https://bg-software.com/imgs/website-icon.png"
